@@ -1,0 +1,14 @@
+[functions.flutterwave-webhook]
+verify_jwt = false
+
+[functions.auto-complete-orders]
+verify_jwt = false
+
+[functions.expire-sponsored-campaigns]
+verify_jwt = false
+
+[functions.invite-admin]
+verify_jwt = true
+
+[functions.accept-admin-invitation]
+verify_jwt = true
